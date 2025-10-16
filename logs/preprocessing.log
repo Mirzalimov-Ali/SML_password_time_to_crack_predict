@@ -1,0 +1,844 @@
+2025-10-15 17:30:38,716 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-15 17:31:30,550 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-15 17:31:30,550 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-15 17:31:30,551 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-15 17:31:30,780 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol']
+2025-10-15 17:31:30,783 - INFO - preprocessing - Final dataset created with shape: (100000, 16)
+2025-10-15 17:31:30,796 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol', 'time_to_crack']
+2025-10-15 17:51:40,280 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-15 17:51:40,280 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-15 17:51:40,299 - INFO - preprocessing - Log transformation applied to: []
+2025-10-15 17:51:40,300 - INFO - preprocessing - Final dataset created with shape: (100000, 3)
+2025-10-15 17:58:09,710 - INFO - use_fill_missing_values - file created to path: data/filledMissingValues\missing_values_filled_dataset.csv
+2025-10-15 17:58:50,338 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-15 17:58:50,339 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-15 17:58:50,339 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-15 17:58:50,581 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol']
+2025-10-15 17:58:50,584 - INFO - preprocessing - Final dataset created with shape: (100000, 16)
+2025-10-15 17:58:50,610 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol', 'time_to_crack']
+2025-10-15 17:58:50,610 - INFO - use_preprocessing - file created to path: data/preprocessed\preprocessed_dataset.csv
+2025-10-15 18:02:46,233 - INFO - use_fill_missing_values - dataset loaded with shape: (100000, 3)
+2025-10-15 18:03:04,590 - INFO - use_fill_missing_values - dataset loaded with shape: (100000, 3)
+2025-10-15 18:03:04,592 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-15 18:03:04,592 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-15 18:03:04,612 - INFO - preprocessing - Log transformation applied to: []
+2025-10-15 18:03:04,613 - INFO - preprocessing - Final dataset created with shape: (100000, 3)
+2025-10-15 18:03:04,613 - INFO - use_fill_missing_values - missing values filled successfully
+2025-10-15 18:03:04,614 - INFO - use_fill_missing_values - file created to path: data/filledMissingValues\missing_values_filled_dataset.csv
+2025-10-15 18:03:11,411 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-15 18:03:11,412 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-15 18:03:11,412 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-15 18:03:11,645 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol']
+2025-10-15 18:03:11,649 - INFO - preprocessing - Final dataset created with shape: (100000, 16)
+2025-10-15 18:03:11,664 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol', 'time_to_crack']
+2025-10-15 18:03:11,665 - INFO - use_preprocessing - file created to path: data/preprocessed\preprocessed_dataset.csv
+2025-10-15 19:00:43,605 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-15 19:00:43,607 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-15 19:00:43,607 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-15 19:00:43,836 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol']
+2025-10-15 19:00:43,842 - INFO - preprocessing - Final dataset created with shape: (100000, 16)
+2025-10-15 19:00:43,857 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'digit_count', 'symbol_count', 'has_upper', 'has_symbol', 'time_to_crack']
+2025-10-15 19:00:43,858 - INFO - use_preprocessing - file created to path: data/preprocessed\preprocessed_dataset.csv
+2025-10-15 19:01:54,792 - INFO - use_fill_missing_values - dataset loaded with shape: (100000, 3)
+2025-10-15 19:01:54,794 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-15 19:01:54,794 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-15 19:01:54,814 - INFO - preprocessing - Log transformation applied to: []
+2025-10-15 19:01:54,815 - INFO - preprocessing - Final dataset created with shape: (100000, 3)
+2025-10-15 19:01:54,815 - INFO - use_fill_missing_values - missing values filled successfully
+2025-10-15 19:01:54,815 - INFO - use_fill_missing_values - file created to path: data/filledMissingValues\missing_values_filled_dataset.csv
+2025-10-15 19:02:04,219 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-15 19:02:04,220 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-15 19:02:04,220 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-15 19:02:04,448 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'number_count', 'symbol_count', 'has_upper', 'has_symbol']
+2025-10-15 19:02:04,452 - INFO - preprocessing - Final dataset created with shape: (100000, 16)
+2025-10-15 19:02:04,469 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'number_count', 'symbol_count', 'has_upper', 'has_symbol', 'time_to_crack']
+2025-10-15 19:02:04,469 - INFO - use_preprocessing - file created to path: data/preprocessed\preprocessed_dataset.csv
+2025-10-16 09:19:29,847 - INFO - notebook_data_loader - datasets successfully imported
+2025-10-16 09:19:29,964 - INFO - notebook_data_loader - Data merged successfully
+2025-10-16 09:20:39,445 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 09:20:39,446 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 09:20:39,470 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 09:20:39,471 - INFO - preprocessing - Final dataset created with shape: (100000, 3)
+2025-10-16 09:22:41,725 - INFO - notebook_preprocessing - dataset successfully imported
+2025-10-16 09:22:41,762 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-16 09:22:41,764 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 09:22:41,764 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 09:22:42,001 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'number_count', 'symbol_count', 'has_upper', 'has_symbol']
+2025-10-16 09:22:42,005 - INFO - preprocessing - Final dataset created with shape: (100000, 16)
+2025-10-16 09:22:42,020 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'number_count', 'symbol_count', 'has_upper', 'has_symbol', 'time_to_crack']
+2025-10-16 09:22:42,020 - INFO - notebook_preprocessing - dataset successfully preprocessed
+2025-10-16 09:22:42,022 - INFO - notebook_preprocessing - missing values: 
+id               0
+length           0
+upper_count      0
+lower_count      0
+vowel_count      0
+number_count     0
+symbol_count     0
+text_count       0
+password         0
+has_upper        0
+has_lower        0
+has_vowel        0
+has_number       0
+has_symbol       0
+has_text         0
+time_to_crack    0
+dtype: int64
+2025-10-16 09:22:42,022 - INFO - notebook_preprocessing - object type columns: 0
+2025-10-16 10:37:37,427 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 10:37:37,427 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 10:37:37,436 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 10:37:37,437 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 10:37:37,465 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 10:37:37,465 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 10:37:37,468 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 10:37:37,468 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 10:37:37,469 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 11:51:53,632 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 11:51:53,633 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 11:51:53,636 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 11:51:53,637 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 11:51:53,660 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 11:51:53,660 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 11:51:53,663 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 11:51:53,663 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 11:51:53,663 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:23:17,318 - INFO - use_fill_missing_values - dataset loaded with shape: (100000, 3)
+2025-10-16 12:23:17,320 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:23:17,320 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:23:17,340 - INFO - preprocessing - Final dataset created with shape: (100000, 3)
+2025-10-16 12:23:17,341 - INFO - use_fill_missing_values - missing values filled successfully
+2025-10-16 12:23:17,341 - INFO - use_fill_missing_values - file created to path: data/filledMissingValues\missing_values_filled_dataset.csv
+2025-10-16 12:48:35,132 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-16 12:48:35,133 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:48:35,133 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:48:35,133 - ERROR - preprocessing - Error in getDataset: cannot access local variable 'x' where it is not associated with a value
+2025-10-16 12:48:35,135 - ERROR - preprocessing - Error while doing logTransformation: 'NoneType' object has no attribute 'select_dtypes'
+2025-10-16 12:48:35,135 - INFO - use_preprocessing - file created to path: data/preprocessed\preprocessed_dataset.csv
+2025-10-16 12:51:10,824 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-16 12:51:10,826 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:51:10,826 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:51:11,029 - INFO - preprocessing - Final dataset created with shape: (100000, 16)
+2025-10-16 12:51:11,044 - INFO - preprocessing - Log transformation applied to: ['upper_count', 'number_count', 'symbol_count', 'has_upper', 'has_symbol', 'time_to_crack']
+2025-10-16 12:51:11,045 - INFO - use_preprocessing - file created to path: data/preprocessed\preprocessed_dataset.csv
+2025-10-16 12:56:32,304 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:56:32,304 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:56:32,308 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:32,308 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:56:32,345 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:56:32,345 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:56:32,348 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:32,349 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:56:32,350 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:43,376 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:56:43,377 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:56:43,381 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:43,381 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:56:43,412 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:56:43,412 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:56:43,415 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:43,415 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:56:43,416 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:51,760 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:56:51,760 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:56:51,764 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:51,764 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:56:51,795 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:56:51,795 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:56:51,799 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:56:51,799 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:56:51,800 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:57:27,922 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:57:27,922 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:57:27,926 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:57:27,926 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:57:27,959 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:57:27,959 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:57:27,963 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:57:27,964 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:57:27,964 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:58:00,875 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:58:00,875 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:58:00,879 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:58:00,880 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:58:00,912 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:58:00,912 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:58:02,065 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:58:02,065 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:58:02,068 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:58:02,068 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:58:02,099 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:58:02,099 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:58:04,409 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:58:04,410 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:58:04,413 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:58:04,413 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:58:04,438 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:58:04,439 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:58:08,312 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:58:08,312 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:58:08,316 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:58:08,317 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:58:08,341 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:58:08,341 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:58:55,593 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 12:58:55,593 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 12:58:55,596 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:58:55,597 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:58:55,630 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 12:58:55,630 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 12:58:55,634 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 12:58:55,635 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 12:58:55,635 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:01:23,332 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:01:23,332 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:01:23,335 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:01:23,336 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:01:23,360 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:01:23,360 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:01:23,362 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:01:23,363 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:01:23,363 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:01:43,039 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:01:43,039 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:01:43,042 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:01:43,042 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:01:43,072 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:01:43,072 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:01:43,075 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:01:43,076 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:01:43,076 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:02:03,927 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:02:03,927 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:02:03,930 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:02:03,931 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:02:03,931 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:02:18,939 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:02:18,939 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:02:18,942 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:02:18,942 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:02:18,964 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:02:18,965 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:02:18,968 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:02:18,969 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:02:18,969 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:01,373 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:04:01,373 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:04:01,377 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:01,377 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:04:01,405 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:04:01,405 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:04:01,409 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:01,409 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:04:01,411 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:13,536 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:04:13,536 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:04:13,540 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:13,540 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:04:13,541 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:19,220 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:04:19,220 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:04:19,222 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:19,223 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:04:19,252 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:04:19,252 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:04:19,256 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:04:19,256 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:04:19,257 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:14:54,389 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:14:54,389 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:14:54,393 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:14:54,394 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:14:54,426 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:14:54,426 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:14:54,431 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:14:54,431 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:14:54,432 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:09,945 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:18:09,947 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:18:09,950 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:09,951 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:18:09,979 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:18:09,979 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:18:09,983 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:09,983 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:18:09,984 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:10,812 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:18:10,812 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:18:10,816 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:10,816 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:18:10,841 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:18:10,841 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:18:10,846 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:10,846 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:18:10,846 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:11,292 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:18:11,292 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:18:11,296 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:11,297 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:18:11,323 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:18:11,323 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:18:11,327 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:11,327 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:18:11,329 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:21,213 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:18:21,213 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:18:21,216 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:21,217 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:18:21,252 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:18:21,252 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:18:21,258 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:18:21,258 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:18:21,259 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:19:26,267 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:19:26,267 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:19:26,271 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:19:26,271 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:19:26,303 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:19:26,303 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:19:26,308 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:19:26,308 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:19:26,309 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:19:45,875 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:19:45,875 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:19:45,878 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:19:45,879 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:19:45,905 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:19:45,905 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:19:45,909 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:19:45,909 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:19:45,910 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:03,949 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:20:03,949 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:20:03,952 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:03,952 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:20:03,987 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:20:03,987 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:20:03,992 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:03,992 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:20:03,993 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:05,036 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:20:05,037 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:20:05,040 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:05,040 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:20:05,073 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:20:05,073 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:20:05,078 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:05,078 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:20:05,079 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:08,438 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:20:08,438 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:20:08,441 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:08,442 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:20:08,466 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:20:08,466 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:20:08,470 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:08,470 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:20:08,471 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:09,332 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:20:09,332 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:20:09,335 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:09,335 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:20:09,360 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:20:09,360 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:20:09,364 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:20:09,364 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:20:09,365 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:19,676 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:25:19,676 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:25:19,680 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:19,680 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:25:19,707 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:25:19,707 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:25:19,711 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:19,711 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:25:19,712 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:31,609 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:25:31,610 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:25:31,613 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:31,613 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:25:31,639 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:25:31,640 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:25:31,643 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:31,643 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:25:31,644 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:40,105 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:25:40,105 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:25:40,108 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:40,109 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:25:40,136 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:25:40,137 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:25:40,140 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:25:40,141 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:25:40,141 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:26:25,336 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:26:25,336 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:26:25,341 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:26:25,341 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:26:25,398 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:26:25,398 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:26:25,411 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:26:25,411 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:26:25,412 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:27:02,027 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:27:02,028 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:27:02,034 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:27:02,035 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:27:04,726 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:27:04,727 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:27:04,735 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:27:04,735 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:27:04,793 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:27:04,793 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:27:04,805 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:27:04,806 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:27:04,807 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:27:04,942 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:27:04,942 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:27:04,945 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:27:04,945 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:29:15,100 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:29:15,100 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:29:15,103 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:29:15,103 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:29:15,132 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:29:15,133 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:29:15,137 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:29:15,138 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:29:15,138 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:06,148 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:31:06,148 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:31:06,151 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:06,151 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:31:06,186 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:31:06,186 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:31:06,190 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:06,190 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:31:06,191 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:15,573 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:31:15,573 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:31:15,576 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:15,577 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:31:15,612 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:31:15,612 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:31:15,616 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:15,617 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:31:15,617 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:26,190 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:31:26,190 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:31:26,193 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:26,195 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:31:26,240 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:31:26,240 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:31:26,245 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:26,245 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:31:26,245 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:27,755 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:31:27,755 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:31:27,758 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:27,759 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:31:27,794 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:31:27,794 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:31:27,800 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:27,800 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:31:27,801 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:30,977 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:31:30,977 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:31:30,980 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:30,981 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:31:31,011 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:31:31,011 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:31:31,015 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:31,015 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:31:31,016 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:44,986 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:31:44,986 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:31:44,989 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:44,990 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:31:45,025 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:31:45,025 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:31:45,030 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:31:45,031 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:31:45,031 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:47:01,127 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:47:01,127 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:47:01,133 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:47:01,134 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:47:01,194 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:47:01,194 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:47:01,211 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:47:01,211 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:47:01,215 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:47:23,151 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 13:47:23,151 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 13:47:23,154 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:47:23,154 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 13:47:23,181 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 13:47:23,181 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 13:47:23,185 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 13:47:23,186 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 13:47:23,186 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:01:03,332 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:01:03,332 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:01:03,336 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:01:03,336 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:01:03,363 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:01:03,363 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:01:03,367 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:01:03,367 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:01:03,367 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:07:55,743 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-16 14:07:55,744 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:07:55,745 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:07:55,755 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:07:55,756 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:07:57,160 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:07:57,160 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:07:57,165 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:07:57,165 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:07:57,198 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:07:57,198 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:07:57,202 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:07:57,203 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:07:57,203 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:07:57,245 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-16 14:07:57,245 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:07:57,245 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:07:57,249 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:07:57,250 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:08:54,539 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-16 14:08:54,539 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:08:54,539 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:08:54,547 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:08:54,548 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:08:55,845 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:08:55,845 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:08:55,854 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:08:55,855 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:08:55,906 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:08:55,906 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:08:55,915 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:08:55,916 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:08:55,917 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:08:56,009 - INFO - preprocessing - Preprocessing initialized successfully! Found 8 numerical and 7 categorical features.
+2025-10-16 14:08:56,010 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:08:56,010 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:08:56,022 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:08:56,022 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:11:36,434 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:11:36,434 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:11:36,437 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:36,438 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:11:36,468 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:11:36,469 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:11:36,473 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:36,473 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:11:48,319 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:11:48,319 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:11:48,322 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:48,322 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:11:48,348 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:11:48,348 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:11:48,352 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:48,352 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:11:48,354 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:49,444 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:11:49,444 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:11:49,447 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:49,448 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:11:49,474 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:11:49,474 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:11:49,478 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:49,478 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:11:49,479 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:49,851 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:11:49,851 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:11:49,854 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:49,854 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:11:49,880 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:11:49,881 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:11:49,884 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:49,885 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:11:49,885 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:53,466 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:11:53,466 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:11:53,470 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:53,471 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:11:53,499 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:11:53,500 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:11:53,505 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:53,505 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:11:53,505 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:53,818 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:11:53,818 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:11:53,821 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:53,822 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:11:53,847 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:11:53,847 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:11:53,852 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:11:53,853 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:11:53,853 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:12:33,537 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:12:33,538 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:12:33,541 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:12:33,585 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:12:33,585 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:12:33,589 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:12:33,590 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:19:19,681 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:19:19,682 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:19:19,686 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:19:19,713 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:19:19,713 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:19:19,719 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:19:19,720 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:22:32,907 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:22:32,907 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:22:32,911 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:22:32,915 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:22:32,915 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:22:32,918 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:22:38,130 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:22:38,131 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:22:38,134 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:22:38,164 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:22:38,164 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:22:38,168 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:22:38,169 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:22:38,212 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:22:38,212 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:22:38,216 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:22:38,219 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:22:38,219 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:22:38,223 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:22:49,409 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:22:49,410 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:22:49,413 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:22:49,440 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:22:49,440 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:22:49,445 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:22:49,445 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:22:49,493 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:22:49,493 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:22:49,496 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:22:49,500 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:22:49,500 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:22:49,504 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:25:22,322 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:25:22,322 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:25:22,325 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:25:22,364 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:25:22,364 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:25:22,369 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:25:22,370 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:26:17,913 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:26:17,914 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:26:17,917 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:26:17,944 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:26:17,944 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:26:17,949 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:26:17,949 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:26:38,259 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:26:38,259 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:26:38,263 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:26:38,289 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:26:38,289 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:26:38,294 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:26:38,295 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:34:46,252 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:34:46,252 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:34:46,260 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:34:46,313 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:34:46,313 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:34:46,322 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:34:46,323 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:03,058 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:03,058 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:03,062 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:03,096 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:03,096 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:03,099 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:03,100 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:07,633 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:07,633 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:07,637 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:07,663 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:07,663 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:07,667 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:07,668 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:12,802 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:12,802 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:12,805 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:12,832 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:12,833 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:12,837 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:12,837 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:13,836 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:13,836 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:13,839 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:13,867 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:13,867 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:13,871 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:13,872 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:14,602 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:14,602 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:14,605 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:14,633 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:14,633 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:14,637 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:14,638 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:17,921 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:17,921 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:17,924 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:17,951 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:17,951 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:17,956 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:17,956 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:18,826 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:18,826 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:18,829 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:18,854 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:18,854 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:18,858 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:18,859 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:19,249 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:19,249 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:19,253 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:19,279 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:19,279 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:19,284 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:19,284 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:19,450 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:19,450 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:19,454 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:19,484 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:19,484 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:19,488 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:19,489 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 14:35:23,731 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 14:35:23,731 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 14:35:23,735 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 14:35:23,770 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 14:35:23,770 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 14:35:23,775 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 14:35:23,776 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:15:59,294 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:15:59,294 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:15:59,298 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:15:59,332 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:15:59,332 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:15:59,337 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:15:59,337 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:16:00,774 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:16:00,774 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:16:00,778 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:16:00,803 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:16:00,803 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:16:00,808 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:16:00,808 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:28:49,696 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:28:49,697 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:28:49,703 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:28:49,708 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:28:49,708 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:28:49,716 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:28:49,717 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:28:55,679 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:28:55,679 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:28:55,683 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:28:55,717 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:28:55,717 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:28:55,722 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:28:55,723 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:28:56,534 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:28:56,534 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:28:56,537 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:28:56,562 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:28:56,562 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:28:56,567 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:28:56,568 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:29:51,332 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:29:51,332 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:29:51,335 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:29:51,338 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:29:51,338 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:29:51,342 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:29:51,343 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:29:53,825 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:29:53,826 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:29:53,828 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:29:53,831 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:29:53,831 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:29:53,836 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:29:53,836 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:29:56,645 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:29:56,645 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:29:56,650 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:29:56,675 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:29:56,675 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:29:56,679 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:29:56,680 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:29:56,723 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:29:56,723 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:29:56,727 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:29:56,731 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:29:56,731 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:29:56,737 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:29:56,738 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:30:27,252 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:30:27,252 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:30:27,255 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:30:27,258 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:30:27,258 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:30:27,263 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:30:27,263 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:32:29,174 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:32:29,174 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:32:29,177 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:32:29,179 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:32:29,179 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:32:29,185 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:32:29,185 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:32:46,558 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:32:46,558 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:32:46,561 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:32:46,562 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:32:46,562 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:32:46,567 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:32:46,568 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:41:33,429 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:41:33,429 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:41:33,432 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:41:33,461 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:41:33,461 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:41:33,466 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:41:33,466 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:42:30,787 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:42:30,787 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:42:30,792 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:42:30,820 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:42:30,820 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:42:30,824 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:42:30,826 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:42:52,348 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:42:52,348 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:42:52,352 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:42:52,379 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:42:52,379 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:42:52,384 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:42:52,385 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:45:32,431 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:45:32,431 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:45:32,434 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:45:32,460 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:45:32,460 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:45:32,464 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:45:32,466 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 17:45:57,414 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 17:45:57,414 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 17:45:57,417 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 17:45:57,447 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 17:45:57,447 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 17:45:57,451 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 17:45:57,452 - INFO - preprocessing - Log transformation applied to: []

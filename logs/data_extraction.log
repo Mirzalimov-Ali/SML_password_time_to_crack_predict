@@ -1,0 +1,78 @@
+2025-10-12 18:08:02,052 - INFO - use_data_extraction - URL of million passwords site: https://lucidar.me/en/security/list-of-1000000-most-common-passwords/
+2025-10-12 18:08:07,823 - INFO - use_data_extraction - successfully web scraped, (999998, 2)
+2025-10-12 18:08:08,081 - INFO - use_data_extraction - dataset passwords_list_0.csv saved
+2025-10-12 18:08:08,347 - INFO - use_data_extraction - dataset passwords_list_1.csv saved
+2025-10-12 18:08:08,621 - INFO - use_data_extraction - dataset passwords_list_2.csv saved
+2025-10-12 18:08:08,892 - INFO - use_data_extraction - dataset passwords_list_3.csv saved
+2025-10-12 18:08:09,172 - INFO - use_data_extraction - dataset passwords_list_4.csv saved
+2025-10-12 18:08:09,452 - INFO - use_data_extraction - dataset passwords_list_5.csv saved
+2025-10-12 18:08:09,723 - INFO - use_data_extraction - dataset passwords_list_6.csv saved
+2025-10-12 18:08:10,004 - INFO - use_data_extraction - dataset passwords_list_7.csv saved
+2025-10-12 18:08:10,299 - INFO - use_data_extraction - dataset passwords_list_8.csv saved
+2025-10-12 18:08:10,595 - INFO - use_data_extraction - dataset passwords_list_9.csv saved
+2025-10-12 18:08:57,905 - INFO - use_data_extraction - URL of million passwords site: https://lucidar.me/en/security/list-of-1000000-most-common-passwords/
+2025-10-12 18:09:07,672 - INFO - use_data_extraction - successfully web scraped, (999998, 2)
+2025-10-12 18:09:07,920 - INFO - use_data_extraction - dataset passwords_list_1.csv saved
+2025-10-12 18:09:08,173 - INFO - use_data_extraction - dataset passwords_list_2.csv saved
+2025-10-12 18:09:08,433 - INFO - use_data_extraction - dataset passwords_list_3.csv saved
+2025-10-12 18:09:08,693 - INFO - use_data_extraction - dataset passwords_list_4.csv saved
+2025-10-12 18:09:08,964 - INFO - use_data_extraction - dataset passwords_list_5.csv saved
+2025-10-12 18:09:09,233 - INFO - use_data_extraction - dataset passwords_list_6.csv saved
+2025-10-12 18:09:09,495 - INFO - use_data_extraction - dataset passwords_list_7.csv saved
+2025-10-12 18:09:09,765 - INFO - use_data_extraction - dataset passwords_list_8.csv saved
+2025-10-12 18:09:10,048 - INFO - use_data_extraction - dataset passwords_list_9.csv saved
+2025-10-12 18:09:10,333 - INFO - use_data_extraction - dataset passwords_list_10.csv saved
+2025-10-12 19:41:45,321 - INFO - use_data_extraction - URL of million passwords site: https://lucidar.me/en/security/list-of-1000000-most-common-passwords/
+2025-10-12 19:41:51,174 - INFO - use_data_extraction - successfully web scraped, (999998, 2)
+2025-10-12 19:41:51,439 - INFO - use_data_extraction - dataset passwords_list_1.csv saved
+2025-10-12 19:41:51,699 - INFO - use_data_extraction - dataset passwords_list_2.csv saved
+2025-10-12 19:41:51,962 - INFO - use_data_extraction - dataset passwords_list_3.csv saved
+2025-10-12 19:41:52,224 - INFO - use_data_extraction - dataset passwords_list_4.csv saved
+2025-10-12 19:41:52,495 - INFO - use_data_extraction - dataset passwords_list_5.csv saved
+2025-10-12 19:41:52,769 - INFO - use_data_extraction - dataset passwords_list_6.csv saved
+2025-10-12 19:41:53,029 - INFO - use_data_extraction - dataset passwords_list_7.csv saved
+2025-10-12 19:41:53,304 - INFO - use_data_extraction - dataset passwords_list_8.csv saved
+2025-10-12 19:41:53,592 - INFO - use_data_extraction - dataset passwords_list_9.csv saved
+2025-10-12 19:41:53,885 - INFO - use_data_extraction - dataset passwords_list_10.csv saved
+2025-10-13 18:24:45,918 - INFO - use_data_extraction - URL of million passwords site: https://lucidar.me/en/security/list-of-100000-most-common-passwords/
+2025-10-13 18:24:45,919 - INFO - data_extraction - Start scraping from: https://lucidar.me/en/security/list-of-100000-most-common-passwords/
+2025-10-13 18:24:49,442 - INFO - data_extraction - Extracted 100000 passwords
+2025-10-13 18:24:49,488 - INFO - use_data_extraction - successfully web scraped, (100000, 2)
+2025-10-13 18:24:49,513 - INFO - use_data_extraction - dataset passwords_list_1.csv saved
+2025-10-13 18:24:49,540 - INFO - use_data_extraction - dataset passwords_list_2.csv saved
+2025-10-13 18:24:49,565 - INFO - use_data_extraction - dataset passwords_list_3.csv saved
+2025-10-13 18:24:49,590 - INFO - use_data_extraction - dataset passwords_list_4.csv saved
+2025-10-13 18:24:49,615 - INFO - use_data_extraction - dataset passwords_list_5.csv saved
+2025-10-13 18:24:49,641 - INFO - use_data_extraction - dataset passwords_list_6.csv saved
+2025-10-13 18:24:49,666 - INFO - use_data_extraction - dataset passwords_list_7.csv saved
+2025-10-13 18:24:49,692 - INFO - use_data_extraction - dataset passwords_list_8.csv saved
+2025-10-13 18:24:49,717 - INFO - use_data_extraction - dataset passwords_list_9.csv saved
+2025-10-13 18:24:49,742 - INFO - use_data_extraction - dataset passwords_list_10.csv saved
+2025-10-15 17:29:50,456 - INFO - use_data_extraction - URL of 100k passwords site: https://lucidar.me/en/security/list-of-100000-most-common-passwords/
+2025-10-15 17:29:50,456 - INFO - data_extraction - Start scraping from: https://lucidar.me/en/security/list-of-100000-most-common-passwords/
+2025-10-15 17:29:54,599 - INFO - data_extraction - Extracted 100000 passwords
+2025-10-15 17:29:54,635 - INFO - use_data_extraction - successfully web scraped, (100000, 2)
+2025-10-15 17:29:54,659 - INFO - use_data_extraction - dataset passwords_list_1.csv saved
+2025-10-15 17:29:54,683 - INFO - use_data_extraction - dataset passwords_list_2.csv saved
+2025-10-15 17:29:54,708 - INFO - use_data_extraction - dataset passwords_list_3.csv saved
+2025-10-15 17:29:54,732 - INFO - use_data_extraction - dataset passwords_list_4.csv saved
+2025-10-15 17:29:54,756 - INFO - use_data_extraction - dataset passwords_list_5.csv saved
+2025-10-15 17:29:54,780 - INFO - use_data_extraction - dataset passwords_list_6.csv saved
+2025-10-15 17:29:54,804 - INFO - use_data_extraction - dataset passwords_list_7.csv saved
+2025-10-15 17:29:54,828 - INFO - use_data_extraction - dataset passwords_list_8.csv saved
+2025-10-15 17:29:54,852 - INFO - use_data_extraction - dataset passwords_list_9.csv saved
+2025-10-15 17:29:54,876 - INFO - use_data_extraction - dataset passwords_list_10.csv saved
+2025-10-15 17:40:21,728 - INFO - use_data_extraction - URL of 100k passwords site: https://lucidar.me/en/security/list-of-100000-most-common-passwords/
+2025-10-15 17:40:21,728 - INFO - data_extraction - Start scraping from: https://lucidar.me/en/security/list-of-100000-most-common-passwords/
+2025-10-15 17:40:24,853 - INFO - data_extraction - Extracted 100000 passwords
+2025-10-15 17:40:24,889 - INFO - use_data_extraction - successfully web scraped, (100000, 2)
+2025-10-15 17:40:24,912 - INFO - use_data_extraction - dataset passwords_list_1.csv saved
+2025-10-15 17:40:24,937 - INFO - use_data_extraction - dataset passwords_list_2.csv saved
+2025-10-15 17:40:24,961 - INFO - use_data_extraction - dataset passwords_list_3.csv saved
+2025-10-15 17:40:24,985 - INFO - use_data_extraction - dataset passwords_list_4.csv saved
+2025-10-15 17:40:25,009 - INFO - use_data_extraction - dataset passwords_list_5.csv saved
+2025-10-15 17:40:25,033 - INFO - use_data_extraction - dataset passwords_list_6.csv saved
+2025-10-15 17:40:25,057 - INFO - use_data_extraction - dataset passwords_list_7.csv saved
+2025-10-15 17:40:25,081 - INFO - use_data_extraction - dataset passwords_list_8.csv saved
+2025-10-15 17:40:25,104 - INFO - use_data_extraction - dataset passwords_list_9.csv saved
+2025-10-15 17:40:25,128 - INFO - use_data_extraction - dataset passwords_list_10.csv saved

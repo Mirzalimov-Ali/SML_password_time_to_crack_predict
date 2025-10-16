@@ -1,0 +1,50 @@
+2025-10-12 19:59:43,267 - INFO - data_loader - Loaded file: data/raw\passwords_list_1.csv
+2025-10-12 19:59:43,300 - INFO - data_loader - Loaded file: data/raw\passwords_list_2.csv
+2025-10-12 19:59:43,334 - INFO - data_loader - Loaded file: data/raw\passwords_list_3.csv
+2025-10-12 19:59:43,365 - INFO - data_loader - Loaded file: data/raw\passwords_list_4.csv
+2025-10-12 19:59:43,400 - INFO - data_loader - Loaded file: data/raw\passwords_list_5.csv
+2025-10-12 19:59:43,432 - INFO - data_loader - Loaded file: data/raw\passwords_list_6.csv
+2025-10-12 19:59:43,464 - INFO - data_loader - Loaded file: data/raw\passwords_list_7.csv
+2025-10-12 19:59:43,496 - INFO - data_loader - Loaded file: data/raw\passwords_list_8.csv
+2025-10-12 19:59:43,531 - INFO - data_loader - Loaded file: data/raw\passwords_list_9.csv
+2025-10-12 19:59:43,565 - INFO - data_loader - Loaded file: data/raw\passwords_list_10.csv
+2025-10-12 19:59:43,573 - INFO - data_loader - Data merged successfully. Shape: (999998, 3)
+2025-10-12 19:59:44,007 - INFO - data_loader - Merged data saved to data/raw\merged_dataset.csv
+2025-10-12 19:59:44,007 - INFO - use_data_loader - datasets are merged
+2025-10-13 18:25:48,691 - INFO - data_loader - Loaded file: data/raw\passwords_list_1.csv
+2025-10-13 18:25:48,701 - INFO - data_loader - Loaded file: data/raw\passwords_list_2.csv
+2025-10-13 18:25:48,708 - INFO - data_loader - Loaded file: data/raw\passwords_list_3.csv
+2025-10-13 18:25:48,716 - INFO - data_loader - Loaded file: data/raw\passwords_list_4.csv
+2025-10-13 18:25:48,725 - INFO - data_loader - Loaded file: data/raw\passwords_list_5.csv
+2025-10-13 18:25:48,732 - INFO - data_loader - Loaded file: data/raw\passwords_list_6.csv
+2025-10-13 18:25:48,740 - INFO - data_loader - Loaded file: data/raw\passwords_list_7.csv
+2025-10-13 18:25:48,746 - INFO - data_loader - Loaded file: data/raw\passwords_list_8.csv
+2025-10-13 18:25:48,754 - INFO - data_loader - Loaded file: data/raw\passwords_list_9.csv
+2025-10-13 18:25:48,761 - INFO - data_loader - Loaded file: data/raw\passwords_list_10.csv
+2025-10-13 18:25:48,762 - INFO - data_loader - Data merged successfully. Shape: (100000, 3)
+2025-10-13 18:25:48,802 - INFO - data_loader - Merged data saved to data/raw\merged_dataset.csv
+2025-10-13 18:25:48,802 - INFO - use_data_loader - datasets are merged
+2025-10-15 17:40:41,151 - INFO - data_loader - Loaded file: data/raw\passwords_list_1.csv
+2025-10-15 17:40:41,159 - INFO - data_loader - Loaded file: data/raw\passwords_list_2.csv
+2025-10-15 17:40:41,166 - INFO - data_loader - Loaded file: data/raw\passwords_list_3.csv
+2025-10-15 17:40:41,174 - INFO - data_loader - Loaded file: data/raw\passwords_list_4.csv
+2025-10-15 17:40:41,182 - INFO - data_loader - Loaded file: data/raw\passwords_list_5.csv
+2025-10-15 17:40:41,189 - INFO - data_loader - Loaded file: data/raw\passwords_list_6.csv
+2025-10-15 17:40:41,196 - INFO - data_loader - Loaded file: data/raw\passwords_list_7.csv
+2025-10-15 17:40:41,204 - INFO - data_loader - Loaded file: data/raw\passwords_list_8.csv
+2025-10-15 17:40:41,210 - INFO - data_loader - Loaded file: data/raw\passwords_list_9.csv
+2025-10-15 17:40:41,218 - INFO - data_loader - Loaded file: data/raw\passwords_list_10.csv
+2025-10-15 17:40:41,219 - INFO - data_loader - Data merged successfully. Shape: (100000, 3)
+2025-10-15 17:40:41,259 - INFO - data_loader - Merged data saved to data/raw\merged_dataset.csv
+2025-10-15 17:40:41,259 - INFO - use_data_loader - datasets are merged
+2025-10-16 09:19:29,938 - INFO - data_loader - Loaded file: data/raw\passwords_list_1.csv
+2025-10-16 09:19:29,941 - INFO - data_loader - Loaded file: data/raw\passwords_list_2.csv
+2025-10-16 09:19:29,944 - INFO - data_loader - Loaded file: data/raw\passwords_list_3.csv
+2025-10-16 09:19:29,947 - INFO - data_loader - Loaded file: data/raw\passwords_list_4.csv
+2025-10-16 09:19:29,949 - INFO - data_loader - Loaded file: data/raw\passwords_list_5.csv
+2025-10-16 09:19:29,951 - INFO - data_loader - Loaded file: data/raw\passwords_list_6.csv
+2025-10-16 09:19:29,954 - INFO - data_loader - Loaded file: data/raw\passwords_list_7.csv
+2025-10-16 09:19:29,958 - INFO - data_loader - Loaded file: data/raw\passwords_list_8.csv
+2025-10-16 09:19:29,960 - INFO - data_loader - Loaded file: data/raw\passwords_list_9.csv
+2025-10-16 09:19:29,963 - INFO - data_loader - Loaded file: data/raw\passwords_list_10.csv
+2025-10-16 09:19:29,964 - INFO - data_loader - Data merged successfully. Shape: (100000, 3)

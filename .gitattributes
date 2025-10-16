@@ -1,0 +1,6 @@
+*[[:space:]].csv filter=lfs diff=lfs merge=lfs -text
+*[[:space:]].py filter=lfs diff=lfs merge=lfs -text
+*[[:space:]].ipynb filter=lfs diff=lfs merge=lfs -text
+*[[:space:]].log filter=lfs diff=lfs merge=lfs -text
+*[[:space:]].tsv filter=lfs diff=lfs merge=lfs -text
+*[[:space:]].json filter=lfs diff=lfs merge=lfs -text
