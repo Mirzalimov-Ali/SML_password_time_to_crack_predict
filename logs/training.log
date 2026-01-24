@@ -1,0 +1,65 @@
+2026-01-21 21:13:19,977 - INFO - use_training - Data loaded and balanced successfully
+2026-01-21 21:14:09,371 - INFO - use_training - Data loaded and balanced successfully
+2026-01-21 21:21:26,393 - INFO - use_training - Data loaded and balanced successfully
+2026-01-21 21:21:43,305 - INFO - use_training - Data loaded and balanced successfully
+2026-01-21 21:24:22,388 - INFO - use_training - Data loaded successfully
+2026-01-21 21:25:41,620 - INFO - use_training - Data loaded successfully
+2026-01-24 06:31:09,760 - INFO - use_training - Data loaded successfully
+2026-01-24 06:50:00,260 - INFO - use_training - Data loaded successfully
+2026-01-24 06:50:40,761 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 06:51:08,144 - INFO - use_training - Final regression model saved
+2026-01-24 06:51:08,158 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 07:06:16,071 - INFO - use_training - Data loaded successfully
+2026-01-24 07:06:42,080 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 07:07:00,598 - INFO - use_training - Final regression model saved
+2026-01-24 07:07:00,601 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 07:10:12,649 - INFO - use_training - Data loaded successfully
+2026-01-24 07:10:39,189 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 07:10:57,815 - INFO - use_training - Final regression model saved
+2026-01-24 07:10:57,818 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 07:21:17,034 - INFO - use_training - Data loaded successfully
+2026-01-24 07:21:43,319 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 07:22:01,719 - INFO - use_training - Final regression model saved
+2026-01-24 07:22:01,722 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 07:25:55,152 - INFO - use_training - Data loaded successfully
+2026-01-24 07:26:22,418 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 07:26:40,995 - INFO - use_training - Final regression model saved
+2026-01-24 07:26:40,999 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 07:29:16,918 - INFO - use_training - Data loaded successfully
+2026-01-24 07:29:43,148 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 07:30:01,864 - INFO - use_training - Final regression model saved
+2026-01-24 07:30:01,868 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 07:34:13,876 - INFO - use_training - Data loaded successfully
+2026-01-24 07:34:40,122 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 07:34:58,597 - INFO - use_training - Final regression model saved
+2026-01-24 07:34:58,600 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 07:59:33,422 - INFO - use_training - Data loaded successfully
+2026-01-24 07:59:59,735 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 08:00:18,150 - INFO - use_training - Final regression model saved
+2026-01-24 08:00:18,153 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 08:04:00,274 - INFO - use_training - Data loaded successfully
+2026-01-24 08:04:07,922 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 08:04:14,291 - INFO - use_training - Final regression model saved
+2026-01-24 08:04:14,295 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 08:10:49,291 - INFO - use_training - Data loaded successfully
+2026-01-24 08:10:56,891 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 08:11:03,275 - INFO - use_training - Final regression model saved
+2026-01-24 08:11:03,277 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 08:13:39,986 - INFO - use_training - Data loaded successfully
+2026-01-24 08:13:45,788 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 08:13:51,058 - INFO - use_training - Final regression model saved
+2026-01-24 08:13:51,060 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 08:14:08,391 - INFO - use_training - Data loaded successfully
+2026-01-24 11:25:51,611 - INFO - use_training - Data loaded successfully
+2026-01-24 11:25:57,421 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 11:26:02,669 - INFO - use_training - Final regression model saved
+2026-01-24 11:26:02,672 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 11:31:14,622 - INFO - use_training - Data loaded successfully
+2026-01-24 11:31:28,878 - INFO - use_training - Data loaded successfully
+2026-01-24 11:31:34,632 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 11:31:39,915 - INFO - use_training - Final regression model saved
+2026-01-24 11:31:39,917 - INFO - use_training - Comparison table saved at results/final_results.txt
+2026-01-24 12:40:23,222 - INFO - use_training - Data loaded successfully
+2026-01-24 12:40:29,032 - INFO - use_training - Best StackingRegressor trained
+2026-01-24 12:40:34,321 - INFO - use_training - Final regression model saved
+2026-01-24 12:40:34,324 - INFO - use_training - Comparison table saved at results/final_results.txt

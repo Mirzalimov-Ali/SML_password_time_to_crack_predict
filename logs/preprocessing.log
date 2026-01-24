@@ -842,3 +842,757 @@ dtype: int64
 2025-10-16 17:45:57,447 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
 2025-10-16 17:45:57,451 - INFO - preprocessing - Final dataset created with shape: (2, 16)
 2025-10-16 17:45:57,452 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:51:53,822 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:51:53,822 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:51:53,826 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:51:53,860 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:51:53,860 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:51:53,865 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:51:53,865 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:51:56,620 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:51:56,620 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:51:56,624 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:51:56,649 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:51:56,649 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:51:56,652 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:51:56,653 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:51:59,825 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:51:59,825 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:51:59,828 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:51:59,856 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:51:59,856 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:51:59,861 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:51:59,861 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:57:54,204 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:57:54,204 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:57:54,207 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:57:54,244 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:57:54,244 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:57:54,248 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:57:54,249 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:58:05,357 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:58:05,357 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:58:05,360 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:58:05,389 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:58:05,389 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:58:05,394 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:58:05,395 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:58:12,731 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:58:12,732 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:58:12,734 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:58:12,762 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:58:12,762 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:58:12,766 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:58:12,767 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:58:26,684 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:58:26,684 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:58:26,688 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:58:26,722 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:58:26,722 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:58:26,726 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:58:26,727 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:58:41,115 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:58:41,116 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:58:41,119 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:58:41,149 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:58:41,149 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:58:41,153 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:58:41,154 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:58:42,060 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:58:42,060 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:58:42,063 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:58:42,090 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:58:42,090 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:58:42,094 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:58:42,095 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:58:55,002 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:58:55,002 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:58:55,005 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:58:55,032 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:58:55,032 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:58:55,037 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:58:55,037 - INFO - preprocessing - Log transformation applied to: []
+2025-10-16 19:59:12,981 - INFO - preprocessing - Preprocessing initialized successfully! Found 1 numerical and 1 categorical features.
+2025-10-16 19:59:12,981 - INFO - preprocessing - Pipelines for filling missing values created successfully
+2025-10-16 19:59:12,985 - INFO - preprocessing - Final dataset created with shape: (2, 3)
+2025-10-16 19:59:13,017 - INFO - preprocessing - Categorical features successfully encoded using OrdinalEncoder()
+2025-10-16 19:59:13,017 - INFO - preprocessing - Numerical scaling with MinMaxScaler() configured successfully.
+2025-10-16 19:59:13,022 - INFO - preprocessing - Final dataset created with shape: (2, 16)
+2025-10-16 19:59:13,022 - INFO - preprocessing - Log transformation applied to: []
+2026-01-21 20:55:49,345 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-21 20:55:49,395 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-21 20:55:49,395 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-21 20:55:49,395 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-21 20:55:49,401 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-21 20:55:49,403 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-21 20:55:49,466 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-21 20:55:49,482 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-21 20:55:49,482 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-21 20:56:02,433 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-21 20:56:02,434 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-21 20:56:02,442 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-21 20:56:02,470 - INFO - preprocessing TRAIN - Numerical scaling applied to 20 columns using StandardScaler()
+2026-01-21 20:56:02,470 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-21 20:56:02,481 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-21 20:56:02,537 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-21 20:56:02,542 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-21 20:56:02,542 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-21 20:56:03,425 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-21 20:56:03,644 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-21 20:56:03,645 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 06:53:14,706 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:53:35,879 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:53:37,905 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:53:54,637 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:53:54,653 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:53:54,713 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:53:54,719 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:54:00,946 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:54:00,962 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:54:01,023 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:54:01,028 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:54:09,002 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:54:09,018 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:54:09,077 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:54:09,081 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:55:25,448 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:55:25,463 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:55:25,518 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:55:25,522 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:56:18,854 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:56:18,869 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:56:18,928 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:56:18,932 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:56:26,568 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:56:26,582 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:56:26,640 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:56:26,644 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:56:40,337 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:56:40,351 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:56:40,407 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:56:40,412 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:57:52,512 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:57:52,526 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 06:57:52,581 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 06:57:52,585 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:05:56,955 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-24 07:05:57,004 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:05:57,005 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:05:57,005 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:05:57,009 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:05:57,012 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:05:57,078 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:05:57,093 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:05:57,093 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:06:09,001 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:06:09,002 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 07:06:09,011 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 07:06:09,040 - INFO - preprocessing TRAIN - Numerical scaling applied to 20 columns using StandardScaler()
+2026-01-24 07:06:09,040 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:06:09,053 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 07:06:09,106 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 07:06:09,112 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 07:06:09,112 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:06:09,985 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 07:06:10,203 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 07:06:10,203 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 07:07:10,680 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:07:10,696 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:07:10,753 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:07:10,757 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:09:12,343 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:09:12,357 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:09:12,415 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:09:12,419 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:09:18,377 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:09:18,392 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:09:18,450 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:09:18,454 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:10:01,631 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-24 07:10:01,680 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:10:01,680 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:10:01,680 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:10:01,686 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:10:01,688 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:10:01,751 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:10:01,768 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:10:01,768 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:10:08,777 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:10:08,777 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 07:10:08,786 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 07:10:08,812 - INFO - preprocessing TRAIN - Numerical scaling applied to 20 columns using StandardScaler()
+2026-01-24 07:10:08,812 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:10:08,823 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 07:10:08,876 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 07:10:08,881 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 07:10:08,881 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:10:09,774 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 07:10:09,992 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 07:10:09,992 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 07:11:14,170 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:11:14,186 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:11:14,242 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:11:14,245 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:12:19,556 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:12:19,571 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:12:19,629 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:12:19,634 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:20:53,270 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-24 07:20:53,319 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:20:53,319 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:20:53,319 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:20:53,325 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:20:53,327 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:20:53,396 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:20:53,412 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:20:53,412 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:20:59,743 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-24 07:20:59,792 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:20:59,792 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:20:59,792 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:20:59,798 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:20:59,800 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:20:59,871 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:20:59,888 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:20:59,888 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:21:11,389 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:21:11,390 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 07:21:11,398 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 07:21:11,423 - INFO - preprocessing TRAIN - Numerical scaling applied to 20 columns using StandardScaler()
+2026-01-24 07:21:11,423 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:21:11,433 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 07:21:11,487 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 07:21:11,491 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 07:21:11,491 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:21:12,358 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 07:21:12,574 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 07:21:12,574 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 07:22:15,069 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:22:15,086 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:22:15,145 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:22:15,150 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 07:25:43,934 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-24 07:25:43,982 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:25:43,982 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:25:43,982 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:25:43,990 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:25:43,992 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:25:44,054 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:25:44,070 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:25:44,070 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:25:51,225 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:25:51,226 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 07:25:51,234 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 07:25:51,260 - INFO - preprocessing TRAIN - Numerical scaling applied to 20 columns using StandardScaler()
+2026-01-24 07:25:51,260 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:25:51,271 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 07:25:51,323 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 07:25:51,327 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 07:25:51,327 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:25:52,195 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 07:25:52,411 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 07:25:52,411 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 07:29:06,624 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-24 07:29:06,678 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:29:06,678 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:29:06,678 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:29:06,685 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:29:06,687 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:29:06,758 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:29:06,774 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:29:06,775 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:29:12,755 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:29:12,755 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 07:29:12,764 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 07:29:12,791 - INFO - preprocessing TRAIN - Numerical scaling applied to 20 columns using StandardScaler()
+2026-01-24 07:29:12,791 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:29:12,804 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 07:29:12,855 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 07:29:12,860 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 07:29:12,860 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:29:13,739 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 07:29:13,958 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 07:29:13,958 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 07:34:03,227 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id', 'time_to_crack']
+2026-01-24 07:34:03,275 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:34:03,276 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:34:03,276 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:34:03,282 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:34:03,284 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:34:03,347 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:34:03,364 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:34:03,364 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:34:09,213 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:34:09,214 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 07:34:09,222 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 07:34:09,251 - INFO - preprocessing TRAIN - Numerical scaling applied to 20 columns using StandardScaler()
+2026-01-24 07:34:09,251 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:34:09,261 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 07:34:09,314 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 07:34:09,320 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 07:34:09,320 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:34:10,214 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 07:34:10,438 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 07:34:10,438 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 07:50:45,512 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id']
+2026-01-24 07:50:45,562 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:50:45,562 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:50:45,562 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:50:45,568 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:58:23,381 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id']
+2026-01-24 07:58:23,430 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 07:58:23,430 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 07:58:23,430 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:58:23,436 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 07:58:23,437 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 07:58:23,488 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 07:58:23,496 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 07:58:23,496 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 07:59:29,509 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 07:59:29,510 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 07:59:29,520 - INFO - preprocessing TRAIN - Log transformation applied to: ['time_to_crack', 'pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 07:59:29,547 - INFO - preprocessing TRAIN - Numerical scaling applied to 19 columns using StandardScaler()
+2026-01-24 07:59:29,547 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:59:29,558 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 07:59:29,636 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 07:59:29,641 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 07:59:29,641 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 07:59:30,485 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 07:59:30,697 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 07:59:30,697 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 08:01:46,199 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:01:46,199 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:01:46,251 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:01:46,251 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:01:46,251 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 08:01:46,252 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 08:01:46,252 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 08:01:46,253 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:04:24,523 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:04:24,524 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:04:24,577 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:04:24,578 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:04:24,578 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 08:04:24,578 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 08:04:24,579 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 08:04:24,580 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:09:02,117 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:09:02,117 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:09:02,171 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:09:02,172 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:09:02,172 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 08:09:02,172 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 08:09:02,172 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 08:09:02,174 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:11:20,228 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:11:20,229 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:11:20,283 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:11:20,284 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:11:20,284 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 08:11:20,284 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 08:11:20,284 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 08:11:20,286 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:13:17,916 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id']
+2026-01-24 08:13:17,967 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 08:13:17,967 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 08:13:17,967 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 08:13:17,973 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 08:13:17,974 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 08:13:18,025 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 08:13:18,034 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 08:13:18,034 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 08:13:27,808 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id']
+2026-01-24 08:13:27,858 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 08:13:27,858 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 08:13:27,858 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 08:13:27,864 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 08:13:27,865 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 08:13:27,908 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 08:13:27,916 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 08:13:27,916 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 08:13:35,175 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:13:35,176 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 08:13:35,183 - INFO - preprocessing TRAIN - Log transformation applied to: ['pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 08:13:35,212 - INFO - preprocessing TRAIN - Numerical scaling applied to 19 columns using StandardScaler()
+2026-01-24 08:13:35,212 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 08:13:35,223 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 08:13:35,283 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 08:13:35,288 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 08:13:35,288 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 08:13:36,134 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 08:13:36,344 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 08:13:36,344 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 08:14:21,099 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:14:21,099 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:14:21,154 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:14:21,155 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:14:21,155 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 08:14:21,156 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 08:14:21,156 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 08:14:21,157 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:14:44,075 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:14:44,075 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:14:44,125 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:14:44,125 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:14:44,127 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:14:56,347 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:14:56,347 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:14:56,399 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:14:56,399 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:14:56,401 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:17:34,071 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:17:34,072 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:17:34,126 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:17:34,126 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:17:34,128 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:19:33,887 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:19:33,887 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:19:33,936 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:19:33,936 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:19:33,938 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:19:33,955 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:19:33,955 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:19:34,000 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:19:34,001 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:19:34,002 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:20:59,175 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:20:59,176 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:20:59,225 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:20:59,225 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:20:59,227 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:20:59,245 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:20:59,245 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:20:59,298 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:20:59,298 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:20:59,300 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:21:00,157 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:21:00,157 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:21:00,208 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:21:00,208 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:21:00,210 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:21:00,227 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:21:00,227 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:21:00,275 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:21:00,275 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 08:21:00,277 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:23:04,972 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:23:04,972 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:23:05,023 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:23:05,025 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:23:05,042 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:23:05,042 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:23:05,089 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:23:05,091 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:23:09,205 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:23:09,205 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:23:09,254 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:23:09,255 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:23:09,272 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:23:09,272 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:23:09,322 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:23:09,324 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:23:35,390 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:23:35,390 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:23:35,438 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:23:35,440 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:23:35,457 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:23:35,457 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:23:35,505 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:23:35,507 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:27:11,029 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:27:11,029 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:27:11,079 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:27:11,081 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 08:27:11,110 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 08:27:11,111 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 08:27:11,162 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 08:27:11,164 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:26:31,719 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:26:31,719 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:26:31,773 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:26:34,171 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:26:34,172 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:26:34,226 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:30:43,886 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:31:10,126 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id']
+2026-01-24 11:31:10,174 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 11:31:10,174 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 11:31:10,174 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 11:31:10,180 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 11:31:10,181 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 11:31:10,225 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 11:31:10,232 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 11:31:10,232 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 11:31:21,869 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:31:21,869 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 11:31:21,876 - INFO - preprocessing TRAIN - Log transformation applied to: ['pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 11:31:21,903 - INFO - preprocessing TRAIN - Numerical scaling applied to 19 columns using StandardScaler()
+2026-01-24 11:31:21,903 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 11:31:21,913 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 11:31:21,966 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 11:31:21,971 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 11:31:21,971 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 11:31:22,813 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 11:31:23,022 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 11:31:23,022 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 11:33:27,724 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:33:27,738 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:33:27,798 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:33:27,801 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:39:59,255 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:39:59,270 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:39:59,329 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:39:59,334 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:40:24,776 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:40:24,790 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:40:24,846 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:40:24,850 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:40:41,161 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:40:41,175 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:40:41,231 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:40:41,236 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:45:44,192 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:45:44,206 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:45:44,264 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:45:44,268 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:45:45,466 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:45:45,480 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:45:45,536 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:45:45,540 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:46:26,943 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:46:26,955 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:46:27,014 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:46:27,017 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:46:42,609 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:46:42,622 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:46:42,679 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:46:42,683 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:48:26,140 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:48:26,140 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:48:30,180 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:48:30,180 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:48:30,234 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:48:30,236 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:48:30,254 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:48:30,255 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:48:30,304 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:48:30,306 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:49:43,199 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:49:43,199 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:49:43,248 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:49:43,250 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:49:43,267 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:49:43,268 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:49:43,318 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:49:43,320 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:49:50,176 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:49:50,177 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:49:50,228 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:49:50,230 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:49:50,248 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:49:50,248 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:49:50,300 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:49:50,302 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:52:13,492 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:52:13,492 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:52:13,544 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:52:13,546 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:52:13,567 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:52:13,567 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:52:13,620 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:52:13,622 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:53:13,309 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:53:13,309 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:53:13,358 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:53:13,359 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:53:56,832 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:53:56,832 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:53:56,882 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:53:56,884 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:54:21,712 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:54:21,713 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:54:21,763 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:54:21,763 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 11:54:21,765 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:54:25,728 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:54:25,728 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:54:25,777 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:54:25,777 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 11:54:25,779 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:55:37,187 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:55:37,187 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:55:37,236 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:55:37,237 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 11:55:37,239 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:55:58,586 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:55:58,586 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:55:58,635 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:55:58,635 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 11:55:58,637 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:56:03,784 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:56:03,784 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:56:03,831 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:56:03,832 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 11:56:03,832 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 11:56:03,832 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 11:56:03,834 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:57:12,337 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:57:12,337 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:57:12,385 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:57:12,386 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 11:57:12,386 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 11:57:12,386 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 11:57:12,388 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:57:42,761 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:57:42,761 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:57:42,810 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:57:42,810 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 11:57:42,811 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 11:57:42,811 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 11:57:42,812 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:57:45,567 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:57:45,567 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:57:45,615 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:57:45,616 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 11:57:45,616 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 11:57:45,616 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 11:57:45,617 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 11:57:46,742 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 11:57:46,743 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 11:57:46,792 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 11:57:46,792 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 11:57:46,792 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 11:57:46,793 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 11:57:46,794 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:00:05,683 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:00:05,683 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:00:05,733 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:00:05,734 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:00:05,734 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:00:05,735 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:00:05,736 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:00:59,649 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:00:59,649 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:00:59,700 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:00:59,701 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:00:59,701 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:00:59,701 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:00:59,703 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:02:41,684 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:02:41,684 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:02:41,739 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:02:41,740 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:02:41,740 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:02:41,740 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:02:41,740 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:02:41,742 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:03:20,918 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:03:20,918 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:03:20,965 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:03:20,966 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:03:20,967 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:03:59,055 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:03:59,055 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:03:59,104 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:03:59,105 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:03:59,106 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:40:13,202 - INFO - preprocessing TRAIN - KNNImputer applied to numeric columns: ['id']
+2026-01-24 12:40:13,255 - INFO - preprocessing TRAIN - Filled CATEGORICAL column 'password' with MODE: !QAZ2wsx
+2026-01-24 12:40:13,255 - INFO - preprocessing TRAIN - Missing values filled successfully (TRAIN)
+2026-01-24 12:40:13,255 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 12:40:13,261 - INFO - use_filling - Preprocessing pipeline saved to pipeline/filled_x_train.joblib
+2026-01-24 12:40:13,262 - INFO - use_filling - Preprocessing steps completed successfully.
+2026-01-24 12:40:13,308 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_train.csv
+2026-01-24 12:40:13,316 - INFO - use_filling - Filled dataset saved to data/filled/filled_x_test.csv
+2026-01-24 12:40:13,316 - INFO - use_filling - Successfully filled the dataset and saved all outputs!
+2026-01-24 12:40:18,708 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:40:18,708 - INFO - preprocessing TRAIN - All categorical features encoded using Ordinal Encoding.
+2026-01-24 12:40:18,716 - INFO - preprocessing TRAIN - Log transformation applied to: ['pwd_upper_count', 'pwd_number_count', 'pwd_symbol_count', 'pwd_has_upper', 'pwd_has_symbol', 'pwd_upper_ratio', 'pwd_symbol_ratio']
+2026-01-24 12:40:18,741 - INFO - preprocessing TRAIN - Numerical scaling applied to 19 columns using StandardScaler()
+2026-01-24 12:40:18,741 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 12:40:18,754 - INFO - use_preprocessing - Preprocessing pipeline saved to pipeline/preprodessed_pipeline.joblib
+2026-01-24 12:40:18,809 - INFO - preprocessing TEST - [TEST] Ordinal encoded: password
+2026-01-24 12:40:18,814 - INFO - preprocessing TEST - [TEST] Scaled numeric columns using StandardScaler
+2026-01-24 12:40:18,814 - INFO - use_preprocessing - Preprocessing steps completed successfully.
+2026-01-24 12:40:19,625 - INFO - use_preprocessing - reprocessed dataset saved to data/preprocessed/preprocessed_x_train.csv
+2026-01-24 12:40:19,828 - INFO - use_preprocessing - Preprocessed dataset saved to data/preprocessed/preprocessed_x_test.csv
+2026-01-24 12:40:19,828 - INFO - use_preprocessing - Successfully preprocessed the dataset and saved all outputs!
+2026-01-24 12:40:52,144 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:40:52,144 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:40:52,196 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:40:52,196 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:40:52,198 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:40:54,281 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:40:54,281 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:40:54,332 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:40:54,332 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:40:54,334 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:41:02,137 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:41:02,137 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:41:02,232 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:41:02,233 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:41:02,233 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:41:02,233 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:41:02,236 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:41:05,470 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:41:05,470 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:41:05,560 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:41:05,561 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:41:05,561 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:41:05,562 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:41:05,562 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:41:05,565 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:41:08,018 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:41:08,018 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:41:08,105 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:41:08,106 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:41:08,109 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:41:28,175 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:41:28,176 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:41:28,259 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:41:28,260 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:41:28,260 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:41:28,260 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:41:28,261 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:41:28,263 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:41:48,945 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:41:48,946 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:41:49,034 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:41:49,034 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:41:49,035 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:41:49,035 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:41:49,035 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:41:49,038 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:41:55,892 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:41:55,892 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:41:55,979 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:41:55,980 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:41:55,983 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:42:00,695 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:42:00,695 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:42:00,785 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:42:00,788 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:42:05,748 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:42:05,748 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:42:05,834 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:42:05,835 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_number_count
+2026-01-24 12:42:05,838 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:48:05,674 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:48:05,674 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:48:05,771 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:48:05,772 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_count
+2026-01-24 12:48:05,772 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_has_symbol
+2026-01-24 12:48:05,773 - INFO - preprocessing TRAIN - Applied log1p transformation to: pwd_symbol_ratio
+2026-01-24 12:48:05,775 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:48:09,031 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:48:09,032 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:48:09,102 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:48:09,104 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:51:11,012 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:51:11,012 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:51:11,107 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:51:11,111 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler
+2026-01-24 12:51:53,327 - INFO - preprocessing TRAIN - Applied KNNImputer to numerical columns
+2026-01-24 12:51:53,328 - INFO - preprocessing TRAIN - Applied MODE imputer to column: password
+2026-01-24 12:51:53,416 - INFO - preprocessing TRAIN - Applied Ordinal Encoding to column: password
+2026-01-24 12:51:53,420 - INFO - preprocessing TRAIN - Scaled numerical columns using StandardScaler

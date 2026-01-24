@@ -1,43 +1,57 @@
+import pandas as pd
+from sklearn.base import BaseEstimator, TransformerMixin
 from src.logger import get_logger
 
 logger = get_logger("feature_engineering", "feature_engineering.log")
 
-class FeatureCreation:
-    def __init__(self, df):
-        self.df = df.copy()
-        logger.info(f"FeatureCreation initialized with dataset shape: {self.df.shape}")
+class FeatureEngineering(BaseEstimator, TransformerMixin):
+    def __init__(self, password_col="password"):
+        self.password_col = password_col
 
-    def create_features(self):
-        try:
-            self.df['length'] = self.df['password'].str.len()
+    def fit(self, X, y=None):
+        return self
 
-            self.df['upper_count'] = self.df['password'].str.count(r'[A-Z]')
-            self.df['lower_count'] = self.df['password'].str.count(r'[a-z]')
-            self.df['vowel_count'] = self.df['password'].str.count(r'[aeiouAEIOU]')
-            self.df['number_count'] = self.df['password'].str.count(r'\d')
-            self.df['symbol_count'] = self.df['password'].str.count(r'[^a-zA-Z0-9]')
-            self.df['text_count'] = self.df['password'].str.count(r'[a-zA-Z]')
+    def transform(self, X):
+        logger.info("Creating password features...")
+        X = X.copy()
 
-            self.df['has_upper'] = (self.df['upper_count'] > 0).map({True: 'Yes', False: 'No'})
-            self.df['has_lower'] = (self.df['lower_count'] > 0).map({True: 'Yes', False: 'No'})
-            self.df['has_vowel'] = (self.df['vowel_count'] > 0).map({True: 'Yes', False: 'No'})
-            self.df['has_number'] = (self.df['number_count'] > 0).map({True: 'Yes', False: 'No'})
-            self.df['has_symbol'] = (self.df['symbol_count'] > 0).map({True: 'Yes', False: 'No'})
-            self.df['has_text'] = (self.df['text_count'] > 0).map({True: 'Yes', False: 'No'})
+        if self.password_col not in X.columns:
+            raise ValueError(f"Column '{self.password_col}' not found in input data")
 
-            logger.info(f"All password features created. Dataset shape now: {self.df.shape}")
-            return self
+        pwd = X[self.password_col].astype(str)
 
-        except Exception as e:
-            logger.error(f"Error in create_features: {e}")
+        X["pwd_length"] = pwd.str.len()
 
-    def getDataset(self):
-        return self.df
+        X["pwd_upper_count"] = pwd.str.count(r"[A-Z]")
+        X["pwd_lower_count"] = pwd.str.count(r"[a-z]")
+        X["pwd_vowel_count"] = pwd.str.count(r"[aeiouAEIOU]")
+        X["pwd_number_count"] = pwd.str.count(r"\d")
+        X["pwd_symbol_count"] = pwd.str.count(r"[^a-zA-Z0-9]")
+        X["pwd_text_count"] = pwd.str.count(r"[a-zA-Z]")
+
+        X["pwd_has_upper"] = (X["pwd_upper_count"] > 0).astype(int)
+        X["pwd_has_lower"] = (X["pwd_lower_count"] > 0).astype(int)
+        X["pwd_has_vowel"] = (X["pwd_vowel_count"] > 0).astype(int)
+        X["pwd_has_number"] = (X["pwd_number_count"] > 0).astype(int)
+        X["pwd_has_symbol"] = (X["pwd_symbol_count"] > 0).astype(int)
+        X["pwd_has_text"] = (X["pwd_text_count"] > 0).astype(int)
+
+        length = X["pwd_length"].replace(0, 1)
+
+        X["pwd_upper_ratio"] = X["pwd_upper_count"] / length
+        X["pwd_lower_ratio"] = X["pwd_lower_count"] / length
+        X["pwd_number_ratio"] = X["pwd_number_count"] / length
+        X["pwd_symbol_ratio"] = X["pwd_symbol_count"] / length
+
+        logger.info("Password feature engineering completed")
+        return X
+
+    def __getstate__(self):
+        state = self.__dict__.copy()
+        if "logger" in state:
+            del state["logger"]
+        return state
     
-
-
-
-
 
 class FeatureSelection:
     def __init__(self, df, target):

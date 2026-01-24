@@ -13,6 +13,7 @@
 
 *   **Type:** regression
 *   **Target:** `time_to_crack` (password buzilish vaqti)
+*   **Dataset size:** 100.000 
 
 ---
 

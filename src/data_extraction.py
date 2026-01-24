@@ -19,20 +19,18 @@ class DataExtraction:
             
             logger.info(f"Start scraping from: {url}")
 
-            r = requests.get(url, headers={"User-Agent": "Mozilla/5.0"})
-            r.raise_for_status()
+            req = requests.get(url, headers={"User-Agent": "Mozilla/5.0"})
 
-            txt = re.search(r'href=["\']([^"\']+\.txt)["\']', r.text)
+            txt = re.search(r'href=["\']([^"\']+\.txt)["\']', req.text)
             if not txt:
                 logger.error('.txt file not found!')
                 raise ValueError(".txt file not found")
 
             txt_url = urljoin(url, txt.group(1))
-            t = requests.get(txt_url, headers={"User-Agent": "Mozilla/5.0"})
-            t.raise_for_status()
+            txt_file = requests.get(txt_url, headers={"User-Agent": "Mozilla/5.0"})
 
-            lines = [ln.strip() for ln in t.text.splitlines() if ln.strip()]
-            self.df = pd.DataFrame({"id": range(1, len(lines) + 1), "password": lines})
+            passwords = [pwd.strip() for pwd in txt_file.text.splitlines() if pwd.strip()]
+            self.df = pd.DataFrame({"id": range(1, len(passwords) + 1), "password": passwords})
 
             logger.info(f"Extracted {len(self.df)} passwords")
             return self.df
@@ -46,16 +44,16 @@ class CrackTimeCalculator:
     def __init__(self):
         pass
 
-    GPS = 1e10 # 10 billion per second
-    MAX = 1e12
+    GPS = 1e10 # 10 billion guesses per second
+    LIMIT = 1e12 # 1 trillion limit
 
     def pool(self, pw):
         try:
             p = 0
-            if any(c.islower() for c in pw): p += 26
-            if any(c.isupper() for c in pw): p += 26
-            if any(c.isdigit() for c in pw): p += 10
-            if any(not c.isalnum() for c in pw): p += 32
+            if any(i.islower() for i in pw): p += 26
+            if any(i.isupper() for i in pw): p += 26
+            if any(i.isdigit() for i in pw): p += 10
+            if any(not i.isalnum() for i in pw): p += 32
             return max(p, 1)
         except Exception as e:
             logger.error(f'Error in pool() for password "{pw}": {e}')
@@ -64,8 +62,8 @@ class CrackTimeCalculator:
         try:
             length = len(pw)
             ln = length * math.log(self.pool(pw)) - math.log(self.GPS)
-            sec = math.exp(ln) if ln < 700 else self.MAX
-            sec = min(sec, self.MAX)
+            sec = math.exp(ln) if ln < 700 else self.LIMIT
+            sec = min(sec, self.LIMIT)
             return sec
         except Exception as e:
             logger.error(f'Error in raw_seconds() for password "{pw}": {e}')
